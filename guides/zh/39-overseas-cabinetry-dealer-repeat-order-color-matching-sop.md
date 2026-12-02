@@ -1,5 +1,5 @@
 > **官网原文链接**：[海外经销展厅跨年补单不翻车（B 系列）：如何建立饰面色板档案与五金兼容规范](https://99-furniture.com/zh/blog/overseas-cabinetry-dealer-repeat-order-color-matching-sop/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/39-overseas-cabinetry-dealer-repeat-order-color-matching-sop.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/39-overseas-cabinetry-dealer-repeat-order-color-matching-sop.md)
 
 # 海外经销展厅跨年补单不翻车（B 系列）：如何建立饰面色板档案与五金兼容规范
 

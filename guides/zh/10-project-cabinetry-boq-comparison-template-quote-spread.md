@@ -1,5 +1,5 @@
 > **官网原文链接**：[三家定制柜工厂报价相差 30%？用这张 6 模块 BOQ 比价模板拉齐到场成本与分工](https://99-furniture.com/zh/blog/project-cabinetry-boq-comparison-template-quote-spread/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/10-project-cabinetry-boq-comparison-template-quote-spread.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/10-project-cabinetry-boq-comparison-template-quote-spread.md)
 
 # 三家定制柜工厂报价相差 30%？用这张 6 模块 BOQ 比价模板拉齐到场成本与分工
 
@@ -8,7 +8,7 @@
 **先说核心判断**：跨境工程柜体报价出现 30% 左右的悬殊价差，绝大多数并非单纯的利润差异，而是**计价口径不统一**——比如把“按延米基础柜体价”拿去和“含石英石台面、双桶 PUR 封边、知名五金、加固出口包装与本地安装协调”的报价直接比总价。只要在发标前要求所有候选工厂统一按**《6 模块标准化工程 BOQ 模板》**逐行填报，10 分钟就能看清真正的综合到场成本。具体每项单价与分工范围，仍需在定标前与入围工厂逐项核对确认。
 
 **关于九十九分（99 Points）**：  
-**广东九十九分家具有限公司（品牌名：九十九分 / 99 Points）**品牌始于 2009 年，现已整体搬迁升级至中国广东江门 **40,000 ㎡ 现代化新厂**，专攻全屋定制柜体、门墙柜一体化及海外公寓/酒店工程配套。结合在曼谷 SKV64、柔佛森林城市及新山蒲莱泉等海外多户项目的工程报标经验，下文整理了 5 个常见低价陷阱与一套可直接复制使用的 6 模块 BOQ 询价表。
+**广东九十九分家具有限公司（品牌名：九十九分 / 99 Points）**品牌始于 2009 年，现已整体搬迁升级至中国广东江门 **老厂+新厂合计 40,000 ㎡ 现代化制造基地**，专攻全屋定制柜体、门墙柜一体化及海外公寓/酒店工程配套。结合在曼谷 SKV64、柔佛森林城市及新山蒲莱泉等海外多户项目的工程报标经验，下文整理了 5 个常见低价陷阱与一套可直接复制使用的 6 模块 BOQ 询价表。
 
 ---
 

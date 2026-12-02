@@ -1,5 +1,5 @@
 > **官网原文链接**：[公寓厨柜与玄关柜 3 套主力户型对比报价单模板（K 系列｜直接发厂核价）](https://99-furniture.com/zh/blog/condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/41-condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/41-condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template.md)
 
 # 公寓厨柜与玄关柜 3 套主力户型对比报价单模板（K 系列｜直接发厂核价）
 

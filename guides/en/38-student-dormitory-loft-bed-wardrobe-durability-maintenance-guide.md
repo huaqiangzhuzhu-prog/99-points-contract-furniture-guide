@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Student Dormitory Loft Beds, Desks & Wardrobes (`S` Series): Heavy-Duty Reinforcement, Impact Edging & Easy-Swap Maintenance Guide](https://99-furniture.com/en/blog/student-dormitory-loft-bed-wardrobe-durability-maintenance-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/38-student-dormitory-loft-bed-wardrobe-durability-maintenance-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/38-student-dormitory-loft-bed-wardrobe-durability-maintenance-guide.md)
 
 # Student Dormitory Loft Beds, Desks & Wardrobes (`S` Series): Heavy-Duty Reinforcement, Impact Edging & Easy-Swap Maintenance Guide
 

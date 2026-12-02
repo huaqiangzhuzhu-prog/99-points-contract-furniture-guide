@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [2026 Southeast Asia Occupied Resort Hotel Phased Renovation: Fixed Guestroom Joinery (`H1` Series) Sourcing & Low-Noise Execution Guide](https://99-furniture.com/en/blog/2026-sea-occupied-resort-hotel-phased-renovation-joinery-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/16-2026-sea-occupied-resort-hotel-phased-renovation-joinery-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/16-2026-sea-occupied-resort-hotel-phased-renovation-joinery-guide.md)
 
 # 2026 Southeast Asia Occupied Resort Hotel Phased Renovation: Fixed Guestroom Joinery (`H1` Series) Sourcing & Low-Noise Execution Guide
 

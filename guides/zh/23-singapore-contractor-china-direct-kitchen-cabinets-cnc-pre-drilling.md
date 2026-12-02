@@ -1,5 +1,5 @@
 > **官网原文链接**：[新加坡组屋/私宅装修总包中国直采厨柜（K 系列）：尺寸公差、五金预钻孔与本地安装衔接](https://99-furniture.com/zh/blog/singapore-contractor-china-direct-kitchen-cabinets-cnc-pre-drilling/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/23-singapore-contractor-china-direct-kitchen-cabinets-cnc-pre-drilling.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/23-singapore-contractor-china-direct-kitchen-cabinets-cnc-pre-drilling.md)
 
 # 新加坡组屋/私宅装修总包中国直采厨柜（K 系列）：尺寸公差、五金预钻孔与本地安装衔接
 

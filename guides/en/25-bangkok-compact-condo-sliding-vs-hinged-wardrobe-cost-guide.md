@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Bangkok Compact Condo Sliding vs. Hinged Wardrobes (`W` Series): Space Efficiency, Hardware Life & Maintenance Cost Guide](https://99-furniture.com/en/blog/bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/25-bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/25-bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide.md)
 
 # Bangkok Compact Condo Sliding vs. Hinged Wardrobes (`W` Series): Space Efficiency, Hardware Life & Maintenance Cost Guide
 

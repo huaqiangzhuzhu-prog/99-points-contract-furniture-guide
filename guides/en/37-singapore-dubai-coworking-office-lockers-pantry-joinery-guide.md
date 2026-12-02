@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Singapore & Dubai Coworking Space Lockers, Pantry & Phone-Booth Joinery (`H2` Series): High-Cycle Hardware & Durability Guide](https://99-furniture.com/en/blog/singapore-dubai-coworking-office-lockers-pantry-joinery-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/37-singapore-dubai-coworking-office-lockers-pantry-joinery-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/37-singapore-dubai-coworking-office-lockers-pantry-joinery-guide.md)
 
 # Singapore & Dubai Coworking Space Lockers, Pantry & Phone-Booth Joinery (`H2` Series): High-Cycle Hardware & Durability Guide
 

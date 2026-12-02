@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Avoiding Foshan Trading Brokers: 15-Point Video & On-Site Audit Checklist for Direct Jiangmen Cabinetry Factories](https://99-furniture.com/en/blog/jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/40-jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/40-jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide.md)
 
 # Avoiding Foshan Trading Brokers: 15-Point Video & On-Site Audit Checklist for Direct Jiangmen Cabinetry Factories
 

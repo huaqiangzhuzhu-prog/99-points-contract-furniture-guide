@@ -1,5 +1,5 @@
 > **官网原文链接**：[2.4m–2.7m 一门到顶高门衣柜（W 系列）防弯拆解：冷压工艺、封边厚度与铰链配比](https://99-furniture.com/zh/blog/tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/24-tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/24-tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering.md)
 
 # 2.4m–2.7m 一门到顶高门衣柜（W 系列）防弯拆解：冷压工艺、封边厚度与铰链配比
 
@@ -26,7 +26,7 @@
 
 ### 表 2：高门防弯配置建议与九十九分实机核验
 
-| 门高区间 | 常规防弯建议（结合基材与气候） | 九十九分江门 40,000 ㎡ 新厂实机验证 |
+| 门高区间 | 常规防弯建议（结合基材与气候） | 九十九分江门老厂+新厂合计 40,000 ㎡ 基地实机验证 |
 | :--- | :--- | :--- |
 | **≤ 2.2m 标准门** | 常规双面平衡压贴 + 4 颗铰链 + 双桶 PUR 封边 | `KDT KHA 9409` 开料 + 共翔双桶 PUR |
 | **2.2m–2.4m 通顶门** | 60 吨冷压定型 + 5 颗铰链 + 高湿/强空调区建议加装内置拉直器 | **晟弘 60 吨冷压** + **优禾 `YH-S900` 重型免拉手封边** |

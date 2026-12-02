@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [How Southeast Asian Interior Design Studios Source Small-Batch Whole-House Custom Cabinetry (`B` Series) Direct From a Jiangmen Source Factory](https://99-furniture.com/en/blog/sea-interior-design-studio-jiangmen-factory-small-batch-custom/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/30-sea-interior-design-studio-jiangmen-factory-small-batch-custom.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/30-sea-interior-design-studio-jiangmen-factory-small-batch-custom.md)
 
 # How Southeast Asian Interior Design Studios Source Small-Batch Whole-House Custom Cabinetry (`B` Series) Direct From a Jiangmen Source Factory
 

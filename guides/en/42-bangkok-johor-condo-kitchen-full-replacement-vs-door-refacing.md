@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Bangkok & Johor Bahru Condo Kitchen Renovation (`K` Series): Full Replacement vs. Door & Hardware Refacing Cost and Timeline Guide](https://99-furniture.com/en/blog/bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/42-bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/42-bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing.md)
 
 # Bangkok & Johor Bahru Condo Kitchen Renovation (`K` Series): Full Replacement vs. Door & Hardware Refacing Cost and Timeline Guide
 

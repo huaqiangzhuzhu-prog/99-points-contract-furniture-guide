@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Why Three Cabinetry Quotes Differ by 30%: A 6-Module Project BOQ Template to Compare Landed Cost & Scope Apples-to-Apples](https://99-furniture.com/en/blog/project-cabinetry-boq-comparison-template-quote-spread/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/10-project-cabinetry-boq-comparison-template-quote-spread.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/10-project-cabinetry-boq-comparison-template-quote-spread.md)
 
 # Why Three Cabinetry Quotes Differ by 30%: A 6-Module Project BOQ Template to Compare Landed Cost & Scope Apples-to-Apples
 
@@ -40,7 +40,7 @@ Across condo and hotel tenders in Thailand, Malaysia, the UAE, and Saudi Arabia,
 ## 3. Three Practical Steps After Normalizing All Bids
 
 1. **Recalculate True Landed Cost**: Equalize Incoterms, worktop scope, and hardware tiers across all bidders before ranking price.
-2. **Verify Factory Scale & Machinery**: Audit physical plant capacity (such as 99 Points’ 40,000 m² Jiangmen plant), six-sided CNC boring (drilling), and dual-drum PUR systems to filter out under-equipped workshops.
+2. **Verify Factory Scale & Machinery**: Audit physical plant capacity (such as 99 Points’ 40,000 m² combined Jiangmen plants (existing + new)), six-sided CNC boring (drilling), and dual-drum PUR systems to filter out under-equipped workshops.
 3. **Align Mock-Up & Commercial Terms**: Confirm sampling expectations and phased production terms directly with your top 1–2 factories before contract award.
 
 ---

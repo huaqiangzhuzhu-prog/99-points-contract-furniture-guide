@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Southeast Asia Private Hospital Nurse Station & Clinic Cabinetry (`H2` Series): M&E Cutouts, Access Panels & Disinfectant-Resistant Spec Guide](https://99-furniture.com/en/blog/southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/17-southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/17-southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide.md)
 
 # Southeast Asia Private Hospital Nurse Station & Clinic Cabinetry (`H2` Series): M&E Cutouts, Access Panels & Disinfectant-Resistant Spec Guide
 

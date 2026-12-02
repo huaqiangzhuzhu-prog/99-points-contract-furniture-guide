@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Hotel Mock-Up Room 28-Point Sign-Off & Mass-Production Lock Checklist (`H1` Series Tool)](https://99-furniture.com/en/blog/hotel-mockup-room-signoff-and-mass-production-lock-checklist/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/35-hotel-mockup-room-signoff-and-mass-production-lock-checklist.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/35-hotel-mockup-room-signoff-and-mass-production-lock-checklist.md)
 
 # Hotel Mock-Up Room 28-Point Sign-Off & Mass-Production Lock Checklist (`H1` Series Tool)
 

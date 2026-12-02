@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Auditing a Chinese Custom Cabinetry Manufacturer Before Ordering: An 8-Point Factory Scale & Machinery Verification Checklist](https://99-furniture.com/en/blog/audit-chinese-custom-cabinetry-factory-machinery-checklist/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/09-audit-chinese-custom-cabinetry-factory-machinery-checklist.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/09-audit-chinese-custom-cabinetry-factory-machinery-checklist.md)
 
 # Auditing a Chinese Custom Cabinetry Manufacturer Before Ordering: An 8-Point Factory Scale & Machinery Verification Checklist
 

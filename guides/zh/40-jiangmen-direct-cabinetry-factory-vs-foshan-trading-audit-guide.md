@@ -1,5 +1,5 @@
 > **官网原文链接**：[远离佛山贴牌贸易商：江门直营木作厂视频验厂与现场审厂 15 项必查动作](https://99-furniture.com/zh/blog/jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/40-jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/40-jiangmen-direct-cabinetry-factory-vs-foshan-trading-audit-guide.md)
 
 # 远离佛山贴牌贸易商：江门直营木作厂视频验厂与现场审厂 15 项必查动作
 

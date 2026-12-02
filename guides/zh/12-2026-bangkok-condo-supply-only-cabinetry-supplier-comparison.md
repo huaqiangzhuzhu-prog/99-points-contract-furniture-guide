@@ -1,5 +1,5 @@
 > **官网原文链接**：[2026 曼谷公寓纯供货（Supply-Only）橱柜与四类柜供应商客观对比指南（含双户型同口径比价表）](https://99-furniture.com/zh/blog/2026-bangkok-condo-supply-only-cabinetry-supplier-comparison/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/12-2026-bangkok-condo-supply-only-cabinetry-supplier-comparison.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/12-2026-bangkok-condo-supply-only-cabinetry-supplier-comparison.md)
 
 # 2026 曼谷公寓纯供货（Supply-Only）橱柜与四类柜供应商客观对比指南（含双户型同口径比价表）
 

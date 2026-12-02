@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Anti-Warping Engineering for 2.4 m–2.7 m Full-Height Tall Wardrobe Doors (`W` Series): Cold Pressing, Edge Banding & Hinge Ratios](https://99-furniture.com/en/blog/tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/24-tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/24-tall-wardrobe-doors-anti-warping-cold-press-hinge-engineering.md)
 
 # Anti-Warping Engineering for 2.4 m–2.7 m Full-Height Tall Wardrobe Doors (`W` Series): Cold Pressing, Edge Banding & Hinge Ratios
 

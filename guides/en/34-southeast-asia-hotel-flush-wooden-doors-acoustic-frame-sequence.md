@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Southeast Asia Boutique Hotel Flush & Interior Wooden Doors (`D` Series): Acoustic Seals, Frame Detailing & Site Install Sequence](https://99-furniture.com/en/blog/southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/34-southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/34-southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence.md)
 
 # Southeast Asia Boutique Hotel Flush & Interior Wooden Doors (`D` Series): Acoustic Seals, Frame Detailing & Site Install Sequence
 

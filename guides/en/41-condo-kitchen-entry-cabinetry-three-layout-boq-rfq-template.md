@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Condo Kitchen & Entry Cabinetry Three-Layout BOQ / RFQ Comparison Template (`K` Series | Copy-Ready)](https://99-furniture.com/en/blog/condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/41-condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/41-condo-kitchen-entry-cabinetry-three-layout-boq-rfq-template.md)
 
 # Condo Kitchen & Entry Cabinetry Three-Layout BOQ / RFQ Comparison Template (`K` Series | Copy-Ready)
 

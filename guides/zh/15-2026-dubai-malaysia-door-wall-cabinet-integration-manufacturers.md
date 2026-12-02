@@ -1,5 +1,5 @@
 > **官网原文链接**：[2026 迪拜与马来西亚门墙柜一体（D 系列）源头厂家对比指南：同色封样与交付边界](https://99-furniture.com/zh/blog/2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/15-2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/15-2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers.md)
 
 # 2026 迪拜与马来西亚门墙柜一体（D 系列）源头厂家对比指南：同色封样与交付边界
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂门墙柜一体核心设备与实证底座
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地门墙柜一体核心设备与实证底座
 
 ### 表 2：门墙柜一体化关键设备与工艺闭环
 

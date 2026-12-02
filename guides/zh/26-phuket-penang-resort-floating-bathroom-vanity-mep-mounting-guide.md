@@ -1,5 +1,5 @@
 > **官网原文链接**：[普吉/槟城滨海度假酒店干湿分离浴室柜（V 系列）：悬空承重墙体预埋与给排水避让规范](https://99-furniture.com/zh/blog/phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/26-phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/26-phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide.md)
 
 # 普吉/槟城滨海度假酒店干湿分离浴室柜（V 系列）：悬空承重墙体预埋与给排水避让规范
 

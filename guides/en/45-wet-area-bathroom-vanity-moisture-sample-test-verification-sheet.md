@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Wet-Area Bathroom Vanity 72-Hour Moisture & Edge-Seal Sample Test Sheet (`V` Series | Copy-Ready)](https://99-furniture.com/en/blog/wet-area-bathroom-vanity-moisture-sample-test-verification-sheet/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/45-wet-area-bathroom-vanity-moisture-sample-test-verification-sheet.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/45-wet-area-bathroom-vanity-moisture-sample-test-verification-sheet.md)
 
 # Wet-Area Bathroom Vanity 72-Hour Moisture & Edge-Seal Sample Test Sheet (`V` Series | Copy-Ready)
 

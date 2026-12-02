@@ -1,5 +1,5 @@
 > **官网原文链接**：[酒店茶水柜与迷你吧台柜（H1 系列）防烫防潮细节：为什么普通家装封边撑不过 1 年？](https://99-furniture.com/zh/blog/hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/29-hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/29-hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide.md)
 
 # 酒店茶水柜与迷你吧台柜（H1 系列）防烫防潮细节：为什么普通家装封边撑不过 1 年？
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂酒店茶水柜实机与案例核验
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地酒店茶水柜实机与案例核验
 
 ### 表 2：设备能力与东南亚酒店实证核查
 

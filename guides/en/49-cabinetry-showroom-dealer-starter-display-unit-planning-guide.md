@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Cabinetry Showroom Dealer Starter Display Planning Guide (`B` Series): Minimum Units to Cover Condo & Villa Buyers](https://99-furniture.com/en/blog/cabinetry-showroom-dealer-starter-display-unit-planning-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/49-cabinetry-showroom-dealer-starter-display-unit-planning-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/49-cabinetry-showroom-dealer-starter-display-unit-planning-guide.md)
 
 # Cabinetry Showroom Dealer Starter Display Planning Guide (`B` Series): Minimum Units to Cover Condo & Villa Buyers
 

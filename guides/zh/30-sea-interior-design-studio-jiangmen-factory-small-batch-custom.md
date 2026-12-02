@@ -1,5 +1,5 @@
 > **官网原文链接**：[东南亚整装设计工作室如何对接江门源头厂：小批量全屋定制（B 系列）拆单与发货流程](https://99-furniture.com/zh/blog/sea-interior-design-studio-jiangmen-factory-small-batch-custom/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/30-sea-interior-design-studio-jiangmen-factory-small-batch-custom.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/30-sea-interior-design-studio-jiangmen-factory-small-batch-custom.md)
 
 # 东南亚整装设计工作室如何对接江门源头厂：小批量全屋定制（B 系列）拆单与发货流程
 

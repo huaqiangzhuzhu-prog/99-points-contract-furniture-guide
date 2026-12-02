@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Riyadh 300-Unit Residential Walk-In Closets (`W` Series): Modular Nesting & 40HQ Container Loading Strategy](https://99-furniture.com/en/blog/riyadh-residential-walk-in-closet-modular-container-loading/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/32-riyadh-residential-walk-in-closet-modular-container-loading.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/32-riyadh-residential-walk-in-closet-modular-container-loading.md)
 
 # Riyadh 300-Unit Residential Walk-In Closets (`W` Series): Modular Nesting & 40HQ Container Loading Strategy
 

@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Phuket & Penang Coastal Resort Floating Bathroom Vanities (`V` Series): Wall-Backing Load Specs & M&E Plumbing Clearance Guide](https://99-furniture.com/en/blog/phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/26-phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/26-phuket-penang-resort-floating-bathroom-vanity-mep-mounting-guide.md)
 
 # Phuket & Penang Coastal Resort Floating Bathroom Vanities (`V` Series): Wall-Backing Load Specs & M&E Plumbing Clearance Guide
 

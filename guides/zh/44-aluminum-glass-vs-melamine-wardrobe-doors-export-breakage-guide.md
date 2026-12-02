@@ -1,5 +1,5 @@
 > **官网原文链接**：[铝框玻璃衣柜门 vs 实木颗粒/多层门板（W 系列）：高湿与海运破损率实务对比](https://99-furniture.com/zh/blog/aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/44-aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/44-aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide.md)
 
 # 铝框玻璃衣柜门 vs 实木颗粒/多层门板（W 系列）：高湿与海运破损率实务对比
 

@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [2026 Dubai & Malaysia Door–Wall–Cabinet Integration Manufacturer Comparison Guide: Same-Batch Colour Control & Scope Boundaries](https://99-furniture.com/en/blog/2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/15-2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/15-2026-dubai-malaysia-door-wall-cabinet-integration-manufacturers.md)
 
 # 2026 Dubai & Malaysia Door–Wall–Cabinet Integration Manufacturer Comparison Guide: Same-Batch Colour Control & Scope Boundaries
 

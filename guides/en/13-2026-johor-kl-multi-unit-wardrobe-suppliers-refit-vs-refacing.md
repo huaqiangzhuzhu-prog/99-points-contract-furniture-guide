@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [2026 Johor Bahru & Kuala Lumpur Multi-Unit Wardrobe Supplier Comparison: Full Refit vs. Door Refacing Guide](https://99-furniture.com/en/blog/2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/13-2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/13-2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing.md)
 
 # 2026 Johor Bahru & Kuala Lumpur Multi-Unit Wardrobe Supplier Comparison: Full Refit vs. Door Refacing Guide
 

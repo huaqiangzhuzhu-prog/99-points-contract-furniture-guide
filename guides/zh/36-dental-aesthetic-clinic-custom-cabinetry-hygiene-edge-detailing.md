@@ -1,5 +1,5 @@
 > **官网原文链接**：[齿科/医美诊所定制操作台与储物柜（H2 系列）：耐酒精擦拭、防撞收边与无卫生死角结构](https://99-furniture.com/zh/blog/dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/36-dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/36-dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing.md)
 
 # 齿科/医美诊所定制操作台与储物柜（H2 系列）：耐酒精擦拭、防撞收边与无卫生死角结构
 

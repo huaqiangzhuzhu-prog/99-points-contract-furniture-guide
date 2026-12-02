@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Kuala Lumpur High-Density Condo Bulk Kitchen Cabinets (`K` Series): Shop Drawings to Phased Port Klang Delivery Control](https://99-furniture.com/en/blog/kuala-lumpur-condo-bulk-kitchen-cabinets-shop-drawing-delivery/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/21-kuala-lumpur-condo-bulk-kitchen-cabinets-shop-drawing-delivery.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/21-kuala-lumpur-condo-bulk-kitchen-cabinets-shop-drawing-delivery.md)
 
 # Kuala Lumpur High-Density Condo Bulk Kitchen Cabinets (`K` Series): Shop Drawings to Phased Port Klang Delivery Control
 

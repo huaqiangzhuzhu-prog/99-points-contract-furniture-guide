@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [International School 4-Bed & 6-Bed Dormitory Furniture (`S` Series): Per-Bed Quotation & Safety Verification Guide](https://99-furniture.com/en/blog/international-school-dormitory-furniture-per-bed-quote-safety-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/19-international-school-dormitory-furniture-per-bed-quote-safety-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/19-international-school-dormitory-furniture-per-bed-quote-safety-guide.md)
 
 # International School 4-Bed & 6-Bed Dormitory Furniture (`S` Series): Per-Bed Quotation & Safety Verification Guide
 

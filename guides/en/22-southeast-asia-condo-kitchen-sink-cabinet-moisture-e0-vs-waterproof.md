@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Southeast Asia Condo Kitchen Countertop & Sink-Base Moisture Guide: Why E0 Does Not Mean Waterproof](https://99-furniture.com/en/blog/southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/22-southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/22-southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof.md)
 
 # Southeast Asia Condo Kitchen Countertop & Sink-Base Moisture Guide: Why E0 Does Not Mean Waterproof
 

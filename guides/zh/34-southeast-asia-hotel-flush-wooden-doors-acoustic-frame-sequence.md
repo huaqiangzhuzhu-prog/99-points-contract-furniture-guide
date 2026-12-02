@@ -1,5 +1,5 @@
 > **官网原文链接**：[东南亚精品酒店隐形门与客房木门（D 系列）：隔音密封条、门套收口与现场安装顺序](https://99-furniture.com/zh/blog/southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/34-southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/34-southeast-asia-hotel-flush-wooden-doors-acoustic-frame-sequence.md)
 
 # 东南亚精品酒店隐形门与客房木门（D 系列）：隔音密封条、门套收口与现场安装顺序
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂门墙柜闭环设备核验
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地门墙柜闭环设备核验
 
 ### 表 2：支撑东南亚酒店木门与门墙柜一体化的实名设备
 

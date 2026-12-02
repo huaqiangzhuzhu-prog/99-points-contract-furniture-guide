@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Hotel Minibar & Tea-Station Cabinets (`H1` Series) Heat & Moisture Detailing: Why Residential Edge Banding Fails Within 12 Months](https://99-furniture.com/en/blog/hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/29-hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/29-hotel-minibar-tea-station-cabinet-heat-moisture-pur-edge-guide.md)
 
 # Hotel Minibar & Tea-Station Cabinets (`H1` Series) Heat & Moisture Detailing: Why Residential Edge Banding Fails Within 12 Months
 

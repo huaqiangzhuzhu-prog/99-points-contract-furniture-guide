@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Dental & Aesthetic Clinic Custom Cabinetry (`H2` Series): Alcohol-Resistant Finishes, Impact Edges & Hygiene-First Detailing](https://99-furniture.com/en/blog/dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/36-dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/36-dental-aesthetic-clinic-custom-cabinetry-hygiene-edge-detailing.md)
 
 # Dental & Aesthetic Clinic Custom Cabinetry (`H2` Series): Alcohol-Resistant Finishes, Impact Edges & Hygiene-First Detailing
 
@@ -27,7 +27,7 @@ Across expanding dental chains, aesthetic clinics, and specialist outpatient cen
 
 1. **Respect Sterile vs. Non-Sterile Boundaries:** Commercial custom joinery fits **reception counters, consultation rooms, waiting-area panelling, treatment-room sideboards, and dry consumable storage**. Sterile operating zones, harsh acid labs, or autoclave direct-contact zones require SS304/316 stainless steel or certified medical equipment per local health rules.
 2. **Pair China Cabinets With Local Seamless Solid-Surface Tops:** Clinics generally specify seamless acrylic solid-surface or quartz counters with coved upstands—source precision cabinets from Jiangmen and template seamless tops locally.
-3. **Standardized Rollout for Clinic Chains:** With a 40,000 m² Jiangmen plant, 2026 Guangdong Sci-Tech SME (`2026440704A8024386`), affiliated 2025 High-Tech (`GR202544006203`), and Patent `CN115519646B` ([project portfolio](https://99-furniture.com/en/projects/)), clinic chains can freeze Store #1 CNC modules and replicate consistent brand finishes across Branches #2–#20.
+3. **Standardized Rollout for Clinic Chains:** With a 40,000 m² combined Jiangmen plants (existing + new), 2026 Guangdong Sci-Tech SME (`2026440704A8024386`), affiliated 2025 High-Tech (`GR202544006203`), and Patent `CN115519646B` ([project portfolio](https://99-furniture.com/en/projects/)), clinic chains can freeze Store #1 CNC modules and replicate consistent brand finishes across Branches #2–#20.
 4. **Commercial & Regulatory Transparency:** Local health-authority submittals, pricing, lead times, spares, and warranties are agreed directly with the factory.
 
 ---

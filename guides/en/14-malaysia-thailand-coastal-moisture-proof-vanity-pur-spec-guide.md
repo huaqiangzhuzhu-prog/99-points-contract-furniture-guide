@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Malaysia & Thailand Coastal Moisture-Proof Bathroom Vanity Board Spec & PUR Verification Guide (Clarifying E0 vs. PUR Limits)](https://99-furniture.com/en/blog/malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/14-malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/14-malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide.md)
 
 # Malaysia & Thailand Coastal Moisture-Proof Bathroom Vanity Board Spec & PUR Verification Guide (Clarifying E0 vs. PUR Limits)
 

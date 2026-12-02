@@ -1,5 +1,5 @@
 > **官网原文链接**：[泰国/马来西亚 150 间客房商务酒店固装清单（H1 系列）：床头背板、迷你吧与行李架深化要点](https://99-furniture.com/zh/blog/thailand-malaysia-business-hotel-150-room-fixed-joinery-specs/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/28-thailand-malaysia-business-hotel-150-room-fixed-joinery-specs.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/28-thailand-malaysia-business-hotel-150-room-fixed-joinery-specs.md)
 
 # 泰国/马来西亚 150 间客房商务酒店固装清单（H1 系列）：床头背板、迷你吧与行李架深化要点
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂酒店固装能力与东南亚实证
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地酒店固装能力与东南亚实证
 
 ### 表 2：商务酒店固装制造保障与公开项目边界核验
 

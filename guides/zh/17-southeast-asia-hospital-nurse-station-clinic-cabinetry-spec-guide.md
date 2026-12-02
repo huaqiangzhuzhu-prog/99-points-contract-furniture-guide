@@ -1,5 +1,5 @@
 > **官网原文链接**：[东南亚私立医院护士站与诊室医用木作柜（H2 系列）：管线开孔、检修口与耐消毒液选材指南](https://99-furniture.com/zh/blog/southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/17-southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/17-southeast-asia-hospital-nurse-station-clinic-cabinetry-spec-guide.md)
 
 # 东南亚私立医院护士站与诊室医用木作柜（H2 系列）：管线开孔、检修口与耐消毒液选材指南
 

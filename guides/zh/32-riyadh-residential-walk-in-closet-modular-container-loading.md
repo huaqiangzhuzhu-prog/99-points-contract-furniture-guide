@@ -1,5 +1,5 @@
 > **官网原文链接**：[利雅得 300 套住宅项目步入式衣帽间（W 系列）：模块化标准化拆单与集装箱配载策略](https://99-furniture.com/zh/blog/riyadh-residential-walk-in-closet-modular-container-loading/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/32-riyadh-residential-walk-in-closet-modular-container-loading.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/32-riyadh-residential-walk-in-closet-modular-container-loading.md)
 
 # 利雅得 300 套住宅项目步入式衣帽间（W 系列）：模块化标准化拆单与集装箱配载策略
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂大批量衣帽间产能与核验底座
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地大批量衣帽间产能与核验底座
 
 ### 表 2：支撑 300 套级中东住宅项目的实名设备与资质
 

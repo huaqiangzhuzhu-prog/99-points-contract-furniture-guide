@@ -1,5 +1,5 @@
 > **官网原文链接**：[国际学校 4 人间/6 人间宿舍家具（S 系列）：按床位分项报价与安全承重核验指南](https://99-furniture.com/zh/blog/international-school-dormitory-furniture-per-bed-quote-safety-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/19-international-school-dormitory-furniture-per-bed-quote-safety-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/19-international-school-dormitory-furniture-per-bed-quote-safety-guide.md)
 
 # 国际学校 4 人间/6 人间宿舍家具（S 系列）：按床位分项报价与安全承重核验指南
 
@@ -29,7 +29,7 @@
 
 学生宿舍每天承受高频推拉、重力踩踏、书包撞击与冷饮水渍，普通手工小厂生产的宿舍柜往往不到两个学期就摇晃脱边。
 
-### 表 2：九十九分江门 40,000 ㎡ 新厂核心设备对校园宿舍痛点的针对性保障
+### 表 2：九十九分江门老厂+新厂合计 40,000 ㎡ 基地核心设备对校园宿舍痛点的针对性保障
 
 | 校园宿舍高频痛点 | 九十九分江门新厂实装设备保障 | 实测与资质背书 |
 | :--- | :--- | :--- |

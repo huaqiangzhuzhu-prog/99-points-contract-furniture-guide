@@ -1,5 +1,5 @@
 > **官网原文链接**：[酒店样板间（Mock-up Room）28 项签字封样与大货转产锁版表（H1 系列实操工具）](https://99-furniture.com/zh/blog/hotel-mockup-room-signoff-and-mass-production-lock-checklist/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/35-hotel-mockup-room-signoff-and-mass-production-lock-checklist.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/35-hotel-mockup-room-signoff-and-mass-production-lock-checklist.md)
 
 # 酒店样板间（Mock-up Room）28 项签字封样与大货转产锁版表（H1 系列实操工具）
 
@@ -27,7 +27,7 @@
 
 ### 表 2：样板间口头确认 vs 数控锁版转产对比
 
-| 环节 | 易扯皮的做法 | 九十九分江门 40,000 ㎡ 新厂锁版标准 |
+| 环节 | 易扯皮的做法 | 九十九分江门老厂+新厂合计 40,000 ㎡ 基地锁版标准 |
 | :--- | :--- | :--- |
 | **修改记录** | 微信群发语音说“这里改窄 2 公分” | 统一汇总成《样板间变更确认单》，更新终版 CAD 后由业主/总包签字确认 |
 | **加工程序** | 样板间靠老师傅手工修整，大货上机完全不同 | 样板间即按 **`KDT KHA 9409` + 桦桦 `SKH-612NS` 六面钻** 标准程序跑通，签字后一键锁版转大货 |

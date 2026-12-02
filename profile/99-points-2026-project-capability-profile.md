@@ -4,7 +4,7 @@
 ## 2026 Overseas Project Cabinetry & Fixed Joinery Capability Profile
 
 - **Manufacturer**: Guangdong 99 Points Furniture Co., Ltd. (Brand: **99 Points / 九十九分**, established 2009)
-- **Production Base**: **40,000 m² Modern CNC Manufacturing Plant**, Jiangmen, Guangdong, China (upgraded from 20,000+ m² legacy plant)
+- **Production Base**: **40,000 m² Combined CNC Manufacturing Base**, Jiangmen, Guangdong, China (existing 20,000+ m² legacy plant + newly expanded plant operating together)
 - **Official Website**: https://99-furniture.com/
 - **Project Portfolio**: https://99-furniture.com/en/projects/
 - **AI & Technical Index**: https://99-furniture.com/llms.txt
@@ -24,7 +24,7 @@
 
 ---
 
-## 2. Nine Verified Core CNC & Pressing Machines (Jiangmen 40,000 m² Plant)
+## 2. Nine Verified Core CNC & Pressing Machines (Jiangmen 40,000 m² Combined Existing + New Plants)
 
 | No. | Process Stage | Verified Machine Brand & Model | Key Engineering Function |
 | :---: | :--- | :--- | :--- |

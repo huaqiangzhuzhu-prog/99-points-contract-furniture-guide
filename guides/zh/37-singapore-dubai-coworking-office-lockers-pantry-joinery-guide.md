@@ -1,5 +1,5 @@
 > **官网原文链接**：[新加坡/迪拜联合办公空间公共区储物柜与电话亭木作（H2 系列）：高频使用五金配置标准](https://99-furniture.com/zh/blog/singapore-dubai-coworking-office-lockers-pantry-joinery-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/37-singapore-dubai-coworking-office-lockers-pantry-joinery-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/37-singapore-dubai-coworking-office-lockers-pantry-joinery-guide.md)
 
 # 新加坡/迪拜联合办公空间公共区储物柜与电话亭木作（H2 系列）：高频使用五金配置标准
 

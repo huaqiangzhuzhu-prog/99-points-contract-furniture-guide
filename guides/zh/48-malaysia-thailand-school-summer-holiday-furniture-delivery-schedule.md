@@ -1,5 +1,5 @@
 > **官网原文链接**：[马来西亚与泰国国际学校图书馆书架、教室储物柜与宿舍暑期集中交付排期表（S 系列）](https://99-furniture.com/zh/blog/malaysia-thailand-school-summer-holiday-furniture-delivery-schedule/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/48-malaysia-thailand-school-summer-holiday-furniture-delivery-schedule.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/48-malaysia-thailand-school-summer-holiday-furniture-delivery-schedule.md)
 
 # 马来西亚与泰国国际学校图书馆书架、教室储物柜与宿舍暑期集中交付排期表（S 系列）
 

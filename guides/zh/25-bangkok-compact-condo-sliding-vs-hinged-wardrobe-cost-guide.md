@@ -1,5 +1,5 @@
 > **官网原文链接**：[曼谷小户型公寓推拉门 vs 平开门衣柜（W 系列）：空间利用率、五金寿命与维修成本对比](https://99-furniture.com/zh/blog/bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/25-bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/25-bangkok-compact-condo-sliding-vs-hinged-wardrobe-cost-guide.md)
 
 # 曼谷小户型公寓推拉门 vs 平开门衣柜（W 系列）：空间利用率、五金寿命与维修成本对比
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂对曼谷小户型批量衣柜的工艺支撑
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地对曼谷小户型批量衣柜的工艺支撑
 
 ### 表 2：针对曼谷紧凑公寓衣柜的关键设备与项目实证
 

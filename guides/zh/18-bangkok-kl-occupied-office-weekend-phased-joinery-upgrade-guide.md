@@ -1,5 +1,5 @@
 > **官网原文链接**：[曼谷与吉隆坡在营写字楼周末分期木作升级（H2 系列）：茶水间、储物柜与前台预制快装指南](https://99-furniture.com/zh/blog/bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/18-bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/18-bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide.md)
 
 # 曼谷与吉隆坡在营写字楼周末分期木作升级（H2 系列）：茶水间、储物柜与前台预制快装指南
 
@@ -21,7 +21,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂商办工程支撑力核验
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地商办工程支撑力核验
 
 ### 表 2：商办工程预制交付的关键设备与资质核验
 

@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Bulk Wardrobe Sourcing for Multi-Unit Condos in Johor Bahru: Ensuring CNC Precision, Scale Capacity & Floor-Coded Phased Delivery](https://99-furniture.com/en/blog/johor-bahru-condo-bulk-wardrobes-cnc-phased-delivery-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/04-johor-bahru-condo-bulk-wardrobes-cnc-phased-delivery-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/04-johor-bahru-condo-bulk-wardrobes-cnc-phased-delivery-guide.md)
 
 # Bulk Wardrobe Sourcing for Multi-Unit Condos in Johor Bahru: Ensuring CNC Precision, Scale Capacity & Floor-Coded Phased Delivery
 

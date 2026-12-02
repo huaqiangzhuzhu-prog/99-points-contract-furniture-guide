@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Bangkok & Kuala Lumpur Occupied Office Weekend Phased Joinery Upgrade (`H2` Series): Prefab Pantry, Locker & Reception Guide](https://99-furniture.com/en/blog/bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/18-bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/18-bangkok-kl-occupied-office-weekend-phased-joinery-upgrade-guide.md)
 
 # Bangkok & Kuala Lumpur Occupied Office Weekend Phased Joinery Upgrade (`H2` Series): Prefab Pantry, Locker & Reception Guide
 

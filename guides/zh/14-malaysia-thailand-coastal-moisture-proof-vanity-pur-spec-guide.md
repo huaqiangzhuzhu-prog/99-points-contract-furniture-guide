@@ -1,5 +1,5 @@
 > **官网原文链接**：[马来西亚与泰国滨海防潮浴室柜板材与 PUR 核验指南（说透 E0 与 PUR 的真实边界）](https://99-furniture.com/zh/blog/malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/14-malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/14-malaysia-thailand-coastal-moisture-proof-vanity-pur-spec-guide.md)
 
 # 马来西亚与泰国滨海防潮浴室柜板材与 PUR 核验指南（说透 E0 与 PUR 的真实边界）
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂湿区柜体制造与实证核验
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地湿区柜体制造与实证核验
 
 ### 表 2：湿区浴室柜核心设备保障与东南亚高湿项目实证
 
@@ -56,7 +56,7 @@
 在无干湿分离、花洒直接持续淋水的极端场景下，任何木质板材柜体长期被明水冲刷都会大幅缩短寿命。此类空间建议优先评估铝蜂窝/陶瓷等全防水材质，或通过挡水条与玻璃隔断做好干湿分区后再搭配双桶 PUR 防潮浴室柜。
 
 **Q2：为什么同样标称 PUR 封边，有些工厂做出来还是有明显胶线？**  
-胶线粗细与粘结牢度取决于封边机压轮精度、涂胶量控制与封边带匹配度。九十九分在江门 40,000 ㎡ 新厂实装共翔双桶 PUR 供胶线并结合发明专利封边技术，建议下单前直接索取对应花色的实封边小样对比手感与接缝密封度。
+胶线粗细与粘结牢度取决于封边机压轮精度、涂胶量控制与封边带匹配度。九十九分在江门老厂+新厂合计 40,000 ㎡ 基地实装共翔双桶 PUR 供胶线并结合发明专利封边技术，建议下单前直接索取对应花色的实封边小样对比手感与接缝密封度。
 
 ---
 

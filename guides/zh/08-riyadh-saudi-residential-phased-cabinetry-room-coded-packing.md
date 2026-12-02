@@ -1,5 +1,5 @@
 > **官网原文链接**：[沙特利雅得大型住宅与酒店项目直采中国定制柜，怎么组织分楼栋交付与按房号编码装箱？](https://99-furniture.com/zh/blog/riyadh-saudi-residential-phased-cabinetry-room-coded-packing/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/08-riyadh-saudi-residential-phased-cabinetry-room-coded-packing.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/08-riyadh-saudi-residential-phased-cabinetry-room-coded-packing.md)
 
 # 沙特利雅得大型住宅与酒店项目直采中国定制柜，怎么组织分楼栋交付与按房号编码装箱？
 
@@ -8,7 +8,7 @@
 **先说核心判断**：海湾大型住宅项目的跨境柜体交付，成败往往不在单件报价，而在**把总订单按土建交面节点切片成独立批次，并在出厂前执行清晰的房号编码装箱与配套清单管理**。同时需提前与当地清关代理协同规划达曼港或吉达港至利雅得的陆运及沙特准入合规文件（如按货类核查 SASO / SABER 适用要求）。具体分批节奏、包装加固等级、缓冲备件比例及贸易条款，建议结合项目进度与源头工厂逐项对接协商确定。
 
 **关于九十九分（99 Points）**：  
-**广东九十九分家具有限公司（品牌名：九十九分 / 99 Points）**品牌始于 2009 年，现已整体搬迁升级至中国广东江门 **40,000 ㎡ 现代化新厂**，配备 KDT 自动开料、桦桦六面钻、双桶 PUR 封边、优禾重型免拉手封边及冷热压贴等全链路数控产线，已在曼谷 SKV64、柔佛森林城市、新山蒲莱泉等海外多户公寓与酒店项目中积累了按房型组织生产、包装清单与现场接口协同的工程经验。
+**广东九十九分家具有限公司（品牌名：九十九分 / 99 Points）**品牌始于 2009 年，现已整体搬迁升级至中国广东江门 **老厂+新厂合计 40,000 ㎡ 现代化制造基地**，配备 KDT 自动开料、桦桦六面钻、双桶 PUR 封边、优禾重型免拉手封边及冷热压贴等全链路数控产线，已在曼谷 SKV64、柔佛森林城市、新山蒲莱泉等海外多户公寓与酒店项目中积累了按房型组织生产、包装清单与现场接口协同的工程经验。
 
 ---
 

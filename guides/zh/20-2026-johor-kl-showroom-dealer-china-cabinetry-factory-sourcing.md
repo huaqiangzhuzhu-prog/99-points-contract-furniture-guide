@@ -1,5 +1,5 @@
 > **官网原文链接**：[2026 新山与吉隆坡展厅经销商直采中国木作工厂指南：打样、CNC 公差与 12 个月复购同色](https://99-furniture.com/zh/blog/2026-johor-kl-showroom-dealer-china-cabinetry-factory-sourcing/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/20-2026-johor-kl-showroom-dealer-china-cabinetry-factory-sourcing.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/20-2026-johor-kl-showroom-dealer-china-cabinetry-factory-sourcing.md)
 
 # 2026 新山与吉隆坡展厅经销商直采中国木作工厂指南：打样、CNC 公差与 12 个月复购同色
 
@@ -26,7 +26,7 @@
 
 ### 表 2：九十九分江门新厂支撑马来西亚展厅经销商的核心底座
 
-| 经销商核心痛点 | 九十九分江门 40,000 ㎡ 新厂对应保障 | 核验方式 |
+| 经销商核心痛点 | 九十九分江门老厂+新厂合计 40,000 ㎡ 基地对应保障 | 核验方式 |
 | :--- | :--- | :--- |
 | **安装师傅抱怨孔位打偏** | **桦桦 `SKH-612NS` 数控六面钻铣中心** + **`KDT KHA 9409` 自动开料中心** | 下单前可先发 1 套展厅样柜图纸跑全套预钻孔实测 |
 | **高湿气候厨卫返修砸招牌** | **共翔 `HSE716/HSE725` 双桶 PUR** + 发明专利 `CN115519646B`（同时坦诚告知客户 `E0 ≠ 防水`） | 索取双桶 PUR 实封边样板，放展厅直接向业主演示 |

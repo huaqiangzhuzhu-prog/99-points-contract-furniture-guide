@@ -1,5 +1,5 @@
 > **官网原文链接**：[东南亚公寓厨房台面与水槽柜防潮避坑：为什么 E0 不等于防水？](https://99-furniture.com/zh/blog/southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/22-southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/22-southeast-asia-condo-kitchen-sink-cabinet-moisture-e0-vs-waterproof.md)
 
 # 东南亚公寓厨房台面与水槽柜防潮避坑：为什么 E0 不等于防水？
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂厨柜湿区工艺与设备实证
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地厨柜湿区工艺与设备实证
 
 ### 表 2：厨房水槽区防潮制造保障与东南亚实证
 

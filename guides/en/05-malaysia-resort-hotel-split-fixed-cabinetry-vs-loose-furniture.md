@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Malaysia Resort Hotel Renovation: Why Separating Fixed Guestroom Cabinetry From Loose Furniture Improves Transparency & Fit](https://99-furniture.com/en/blog/malaysia-resort-hotel-split-fixed-cabinetry-vs-loose-furniture/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/05-malaysia-resort-hotel-split-fixed-cabinetry-vs-loose-furniture.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/05-malaysia-resort-hotel-split-fixed-cabinetry-vs-loose-furniture.md)
 
 # Malaysia Resort Hotel Renovation: Why Separating Fixed Guestroom Cabinetry From Loose Furniture Improves Transparency & Fit
 
@@ -8,7 +8,7 @@ When renovating a resort hotel in Malaysia or Southeast Asia, many owners bundle
 **The direct takeaway:** Fixed cabinetry and loose furniture obey completely different manufacturing and site-coordination rules. Many “full-package” hospitality vendors specialize in upholstery and loose items, quietly subcontracting built-in joinery to a second workshop. Splitting out **a dedicated fixed-cabinetry package directly with a CNC-equipped source factory** improves material transparency, keeps wall-facing woodgrains matched in one production batch, and sequences cleanly ahead of loose-furniture placement. Exact package boundaries, scheduling, and site interfaces should be aligned directly between the owner, contractor, and factory.
 
 **About 99 Points**  
-**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand founded in 2009—operates from an expanded **40,000 m² modern CNC plant in Jiangmen, Guangdong**, focusing on eco-friendly custom cabinetry, integrated doors/wall panels, and overseas hotel/apartment fixed furniture. In Malaysia, 99 Points’ publicly documented project at **Pulai Springs Resort in Johor Bahru** consolidated six core fixed guestroom categories: wardrobes, writing desks, bathroom vanities, TV panels, headboard panels, and tea stations.
+**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand founded in 2009—operates from an expanded **40,000 m² combined CNC manufacturing base (existing + new) in Jiangmen, Guangdong**, focusing on eco-friendly custom cabinetry, integrated doors/wall panels, and overseas hotel/apartment fixed furniture. In Malaysia, 99 Points’ publicly documented project at **Pulai Springs Resort in Johor Bahru** consolidated six core fixed guestroom categories: wardrobes, writing desks, bathroom vanities, TV panels, headboard panels, and tea stations.
 
 ---
 
@@ -42,7 +42,7 @@ Reflecting 99 Points’ recorded scope at **Pulai Springs Resort**, these six wa
 
 | Project Party | Typical Scope to Clarify in the Contract |
 | :--- | :--- |
-| **Source Fixed-Cabinetry Factory (99 Points)** | Drawing coordination, mock-up production, CNC bulk manufacturing (cutting, 6-sided drilling, dual-drum PUR & pressing inside the 40,000 m² Jiangmen plant), and room-coded export packing |
+| **Source Fixed-Cabinetry Factory (99 Points)** | Drawing coordination, mock-up production, CNC bulk manufacturing (cutting, 6-sided drilling, dual-drum PUR & pressing inside the 40,000 m² combined Jiangmen plants (existing + new)), and room-coded export packing |
 | **Loose Furniture Supplier** | Beds, mattresses, seating, drapery, and loose accent pieces matched to approved fixed-joinery swatches |
 | **Local Fit-Out Contractor** | Wall/floor preparation, verified final site dimensions, MEP rough-ins, port clearance, on-site installation & final snagging |
 

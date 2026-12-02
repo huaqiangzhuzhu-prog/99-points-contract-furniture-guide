@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Bulk Project Wardrobe Pre-Shipment 12-Point Trial-Assembly & QC Checklist (`W` Series Tool)](https://99-furniture.com/en/blog/bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/43-bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/43-bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist.md)
 
 # Bulk Project Wardrobe Pre-Shipment 12-Point Trial-Assembly & QC Checklist (`W` Series Tool)
 

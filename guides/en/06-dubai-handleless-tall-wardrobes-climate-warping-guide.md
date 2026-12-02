@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Dubai Handleless Tall Wardrobes: Engineering Against Warping & Edge Peeling Under 45°C Heat and Heavy AC Cycles](https://99-furniture.com/en/blog/dubai-handleless-tall-wardrobes-climate-warping-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/06-dubai-handleless-tall-wardrobes-climate-warping-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/06-dubai-handleless-tall-wardrobes-climate-warping-guide.md)
 
 # Dubai Handleless Tall Wardrobes: Engineering Against Warping & Edge Peeling Under 45°C Heat and Heavy AC Cycles
 
@@ -8,7 +8,7 @@ Across luxury residences, serviced apartments, and boutique hotels in Palm Jumei
 **The direct takeaway:** Surviving Dubai’s extreme indoor-outdoor thermal gradient comes down to four verifiable engineering controls: **(1) moisture-stable substrates such as green-core MR-MDF or quality MR plywood (avoiding wide solid-wood slabs), (2) dedicated heavy-duty handleless edge-banding machinery paired with closed dual-drum PUR adhesive, (3) high-tonnage hydraulic cold pressing to minimize internal lamination stress, and (4) concealed door stabiliser bars plus double-sided back-sealing on tall doors exceeding 2.2 metres.** Exact specs, hardware brands, sampling arrangements, and delivery timelines should be agreed directly with the manufacturer per project.
 
 **About 99 Points**  
-**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand established in 2009—operates from an expanded **40,000 m² modern CNC plant in Jiangmen, Guangdong**, producing custom cabinetry, architectural doors/wall panels, and overseas condo/hotel joinery. The new Jiangmen facility is equipped with a **Youhe YH-S900 heavy-duty handleless edge bander**, a **Shenghong MH3248×60T (60-ton) hydraulic cold press**, and **Gongxiang dual-drum PUR edge-banding lines**, giving engineering projects dedicated hardware support for minimalist tall-door joinery.
+**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand established in 2009—operates from an expanded **40,000 m² combined CNC manufacturing base (existing + new) in Jiangmen, Guangdong**, producing custom cabinetry, architectural doors/wall panels, and overseas condo/hotel joinery. The new Jiangmen facility is equipped with a **Youhe YH-S900 heavy-duty handleless edge bander**, a **Shenghong MH3248×60T (60-ton) hydraulic cold press**, and **Gongxiang dual-drum PUR edge-banding lines**, giving engineering projects dedicated hardware support for minimalist tall-door joinery.
 
 ---
 

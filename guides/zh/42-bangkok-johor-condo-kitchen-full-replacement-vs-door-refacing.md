@@ -1,5 +1,5 @@
 > **官网原文链接**：[曼谷/新山公寓旧房翻新（K 系列）：厨房整体换新 vs 仅换门板与五金的成本与工期对比](https://99-furniture.com/zh/blog/bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/42-bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/42-bangkok-johor-condo-kitchen-full-replacement-vs-door-refacing.md)
 
 # 曼谷/新山公寓旧房翻新（K 系列）：厨房整体换新 vs 仅换门板与五金的成本与工期对比
 

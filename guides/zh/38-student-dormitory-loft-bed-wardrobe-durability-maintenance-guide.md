@@ -1,5 +1,5 @@
 > **官网原文链接**：[学生宿舍上床下桌与储物衣柜（S 系列）：高强度使用下的结构加固、防磕碰封边与易维修设计](https://99-furniture.com/zh/blog/student-dormitory-loft-bed-wardrobe-durability-maintenance-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/38-student-dormitory-loft-bed-wardrobe-durability-maintenance-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/38-student-dormitory-loft-bed-wardrobe-durability-maintenance-guide.md)
 
 # 学生宿舍上床下桌与储物衣柜（S 系列）：高强度使用下的结构加固、防磕碰封边与易维修设计
 

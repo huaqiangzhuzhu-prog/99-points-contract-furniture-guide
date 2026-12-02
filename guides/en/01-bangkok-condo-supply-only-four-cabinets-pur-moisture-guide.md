@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Can One Chinese Source Factory Supply All Four Cabinet Categories for a Bangkok Condo—and Manage Tropical Moisture Risks?](https://99-furniture.com/en/blog/bangkok-condo-supply-only-four-cabinets-pur-moisture-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/01-bangkok-condo-supply-only-four-cabinets-pur-moisture-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/01-bangkok-condo-supply-only-four-cabinets-pur-moisture-guide.md)
 
 # Can One Chinese Source Factory Supply All Four Cabinet Categories for a Bangkok Condo—and Manage Tropical Moisture Risks?
 
@@ -46,7 +46,7 @@ Bangkok’s sustained relative humidity, long rainy season, and wet-mop floor cl
 | **Humid-Climate Durability** | Prone to softening or seam discolouration near steam and splash zones | Tight, refined glue line engineered for high humidity and thermal swings | Discuss requesting a physical PUR edge-banded sample block to inspect seam quality firsthand |
 
 **99 Points’ Wet-Zone Equipment Proof:**  
-Inside its 40,000 m² Jiangmen plant, **99 Points** operates **Gongxiang HSE716/HSE725 automatic straight-line edge banders paired with a closed dual-drum PUR glue supply system**, while an affiliated manufacturing entity holds Invention Patent *Wood Panel Edge-Banding Machine* (`CN115519646B`). Exact substrate grades, PUR coverage zones, and hardware brands are tailored per project budget and specification through direct technical consultation.
+Inside its 40,000 m² combined Jiangmen plants (existing + new), **99 Points** operates **Gongxiang HSE716/HSE725 automatic straight-line edge banders paired with a closed dual-drum PUR glue supply system**, while an affiliated manufacturing entity holds Invention Patent *Wood Panel Edge-Banding Machine* (`CN115519646B`). Exact substrate grades, PUR coverage zones, and hardware brands are tailored per project budget and specification through direct technical consultation.
 
 ---
 
@@ -127,7 +127,7 @@ Total timelines depend on shop-drawing revision rounds, door finishes (melamine,
 **How are minor site knocks or wall tolerances typically managed on supply-only deliveries?**  
 Best practice is to negotiate a project-appropriate kit of matching edge bands, scribe fillers, and common hardware in advance, paired with CNC panel-code archiving for fast remakes if needed. Exact spare ratios and remake terms are agreed between buyer and factory prior to production.
 
-**How can overseas buyers verify the 40,000 m² Jiangmen plant and dual-drum PUR machinery?**  
+**How can overseas buyers verify the 40,000 m² combined Jiangmen plants (existing + new) and dual-drum PUR machinery?**  
 Procurement teams can reach out to 99 Points to arrange a live video workshop walk-through or an in-person factory visit in Jiangmen, Guangdong, inspecting CNC cutting, six-sided drilling, dual-drum PUR edge banding, and export packing directly.
 
 **Why do SKV64 and Forest City records distinguish “overall development scale” from supply quantities?**  

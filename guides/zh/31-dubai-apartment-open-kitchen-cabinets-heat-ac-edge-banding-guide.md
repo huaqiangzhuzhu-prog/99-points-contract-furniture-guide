@@ -1,5 +1,5 @@
 > **官网原文链接**：[迪拜精装公寓开放式厨房橱柜（K 系列）：高温空调环境下的板材选型与封边标准](https://99-furniture.com/zh/blog/dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/31-dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/31-dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide.md)
 
 # 迪拜精装公寓开放式厨房橱柜（K 系列）：高温空调环境下的板材选型与封边标准
 
@@ -22,7 +22,7 @@
 
 ---
 
-## 二、九十九分江门 40,000 ㎡ 新厂设备与海外公寓交付实证
+## 二、九十九分江门老厂+新厂合计 40,000 ㎡ 基地设备与海外公寓交付实证
 
 ### 表 2：迪拜开放式厨柜关键制造设备与实体核验
 

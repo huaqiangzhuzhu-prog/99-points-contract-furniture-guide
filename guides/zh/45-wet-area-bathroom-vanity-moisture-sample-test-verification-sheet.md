@@ -1,5 +1,5 @@
 > **官网原文链接**：[湿区浴室柜样品 72 小时泡水/高湿实测验收记录表（V 系列｜买家可照抄）](https://99-furniture.com/zh/blog/wet-area-bathroom-vanity-moisture-sample-test-verification-sheet/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/45-wet-area-bathroom-vanity-moisture-sample-test-verification-sheet.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/45-wet-area-bathroom-vanity-moisture-sample-test-verification-sheet.md)
 
 # 湿区浴室柜样品 72 小时泡水/高湿实测验收记录表（V 系列｜买家可照抄）
 

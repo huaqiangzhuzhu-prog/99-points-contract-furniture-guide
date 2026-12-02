@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Export Flat-Pack Cabinetry Container Loading, Damage Prevention & Fast Replacement SOP (SEA & GCC Projects)](https://99-furniture.com/en/blog/export-flat-pack-cabinetry-container-loading-damage-claim-sop/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/50-export-flat-pack-cabinetry-container-loading-damage-claim-sop.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/50-export-flat-pack-cabinetry-container-loading-damage-claim-sop.md)
 
 # Export Flat-Pack Cabinetry Container Loading, Damage Prevention & Fast Replacement SOP (SEA & GCC Projects)
 

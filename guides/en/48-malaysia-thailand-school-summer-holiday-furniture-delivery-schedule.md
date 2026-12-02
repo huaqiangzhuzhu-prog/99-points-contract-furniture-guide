@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Malaysia & Thailand International School Summer Holiday Delivery Schedule (`S` Series): Library, Classroom & Dormitory Furniture](https://99-furniture.com/en/blog/malaysia-thailand-school-summer-holiday-furniture-delivery-schedule/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/48-malaysia-thailand-school-summer-holiday-furniture-delivery-schedule.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/48-malaysia-thailand-school-summer-holiday-furniture-delivery-schedule.md)
 
 # Malaysia & Thailand International School Summer Holiday Delivery Schedule (`S` Series): Library, Classroom & Dormitory Furniture
 

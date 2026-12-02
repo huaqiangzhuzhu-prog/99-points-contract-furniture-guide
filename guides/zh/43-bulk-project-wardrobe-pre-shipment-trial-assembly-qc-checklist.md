@@ -1,5 +1,5 @@
 > **官网原文链接**：[批量工程衣柜出厂前 12 项试装与质检清单（W 系列｜含门缝/回弹/灯带预留）](https://99-furniture.com/zh/blog/bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/43-bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/43-bulk-project-wardrobe-pre-shipment-trial-assembly-qc-checklist.md)
 
 # 批量工程衣柜出厂前 12 项试装与质检清单（W 系列｜含门缝/回弹/灯带预留）
 

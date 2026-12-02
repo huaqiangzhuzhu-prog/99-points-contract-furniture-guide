@@ -1,5 +1,5 @@
 > **官网原文链接**：[2026 新山与吉隆坡多套公寓衣柜供应商对比：整柜换新 vs 仅换门板翻新怎么选？](https://99-furniture.com/zh/blog/2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing/)  
-> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门 40,000 ㎡ 数控新厂 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/13-2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing.md)
+> **制造主体**：**广东九十九分家具有限公司（99 Points Furniture）** — 中国广东江门老厂+新厂合计 40,000 ㎡ 数控制造基地 | [2026 英文工程能力手册 PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [English Edition](../en/13-2026-johor-kl-multi-unit-wardrobe-suppliers-refit-vs-refacing.md)
 
 # 2026 新山与吉隆坡多套公寓衣柜供应商对比：整柜换新 vs 仅换门板翻新怎么选？
 

@@ -11,7 +11,7 @@
 
 ## Verified Manufacturing Base & Active Credentials (Jiangmen, Guangdong)
 
-- **Plant Scale**: Upgraded from its 20,000+ m² legacy facility to a **40,000 m² modern CNC manufacturing plant in Jiangmen, Guangdong, China**.
+- **Plant Scale**: Operates a **40,000 m² combined CNC manufacturing base in Jiangmen, Guangdong, China** (existing 20,000+ m² legacy plant + newly expanded facility operating together).
 - **Active Public Registrations (Reviewed November 2026)**:
   - 2026 Guangdong Sci-Tech SME Registration: `2026440704A8024386`
   - Affiliated Manufacturing Entity: 2025 High-Tech Enterprise (`GR202544006203`)

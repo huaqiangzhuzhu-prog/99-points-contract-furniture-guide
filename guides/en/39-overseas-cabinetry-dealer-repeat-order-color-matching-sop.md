@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Overseas Cabinetry Showroom Dealers (`B` Series): Building a Repeat-Order Colour Archive & Hardware Compatibility SOP](https://99-furniture.com/en/blog/overseas-cabinetry-dealer-repeat-order-color-matching-sop/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/39-overseas-cabinetry-dealer-repeat-order-color-matching-sop.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/39-overseas-cabinetry-dealer-repeat-order-color-matching-sop.md)
 
 # Overseas Cabinetry Showroom Dealers (`B` Series): Building a Repeat-Order Colour Archive & Hardware Compatibility SOP
 

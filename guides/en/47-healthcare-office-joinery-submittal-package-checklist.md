@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Healthcare & Commercial Office Joinery Submittal Package Checklist (`H2` Series Tool)](https://99-furniture.com/en/blog/healthcare-office-joinery-submittal-package-checklist/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/47-healthcare-office-joinery-submittal-package-checklist.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/47-healthcare-office-joinery-submittal-package-checklist.md)
 
 # Healthcare & Commercial Office Joinery Submittal Package Checklist (`H2` Series Tool)
 

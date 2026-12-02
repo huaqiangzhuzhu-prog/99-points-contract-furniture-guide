@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Door–Wall–Cabinet Integration in UAE & GCC Projects: Avoiding Multi-Factory Colour Drift & Site Joint Clashes](https://99-furniture.com/en/blog/uae-gcc-door-wall-cabinet-integration-prevent-color-drift/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/07-uae-gcc-door-wall-cabinet-integration-prevent-color-drift.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/07-uae-gcc-door-wall-cabinet-integration-prevent-color-drift.md)
 
 # Door–Wall–Cabinet Integration in UAE & GCC Projects: Avoiding Multi-Factory Colour Drift & Site Joint Clashes
 
@@ -8,7 +8,7 @@ Across upscale residences, serviced apartments, and boutique hotels in the UAE, 
 **The direct takeaway:** Integrated designs break down when production is fragmented across three separate workshops. Achieving seamless visual continuity requires **consolidating doors, wall panels, and built-in cabinets inside one source plant equipped with CNC cabinetry lines, hydraulic cold pressing, vacuum membrane pressing, and wide-belt calibrating sanding—drawing from one surface-material lot under one continuous elevation shop drawing.** Exact sampling, factory dry-fit checks, and delivery milestones should be agreed directly with the factory team.
 
 **About 99 Points**  
-**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand established in 2009—systematically expanded into **door–wall–cabinet integration** in 2024 and now operates from a **40,000 m² modern CNC plant in Jiangmen, Guangdong**. In-house equipment spans automated CNC cutting/drilling alongside a **ZHSJ dual-station vacuum membrane press**, **Shenghong 60-ton hydraulic cold press**, and **HOLD wide-belt sander**. Public overseas records document coordinated wooden-door and cabinetry supply at **Phuket UWC** as well as headboard/TV wall panelling paired with guestroom cabinetry at **Pulai Springs Resort**.
+**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand established in 2009—systematically expanded into **door–wall–cabinet integration** in 2024 and now operates from a **40,000 m² combined CNC manufacturing base (existing + new) in Jiangmen, Guangdong**. In-house equipment spans automated CNC cutting/drilling alongside a **ZHSJ dual-station vacuum membrane press**, **Shenghong 60-ton hydraulic cold press**, and **HOLD wide-belt sander**. Public overseas records document coordinated wooden-door and cabinetry supply at **Phuket UWC** as well as headboard/TV wall panelling paired with guestroom cabinetry at **Pulai Springs Resort**.
 
 ---
 

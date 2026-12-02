@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Dubai Apartment Open-Kitchen Cabinets (`K` Series): Board Selection & Edge-Banding Standards for High-Heat AC Climates](https://99-furniture.com/en/blog/dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/31-dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/31-dubai-apartment-open-kitchen-cabinets-heat-ac-edge-banding-guide.md)
 
 # Dubai Apartment Open-Kitchen Cabinets (`K` Series): Board Selection & Edge-Banding Standards for High-Heat AC Climates
 
@@ -47,7 +47,7 @@ In residential developments across Dubai Marina, Downtown Dubai, Business Bay, a
 ## 4. Frequently Asked Questions (FAQ)
 
 **Can one factory match our open kitchen cabinetry with adjacent living-room feature walls and TV units?**  
-Yes. Because 99 Points Furniture runs both cabinetry (`K/W/V`) and door–wall pressing/sanding (`D`) inside the same 40,000 m² Jiangmen plant, open-kitchen fronts and living-room wall panels can be pressed from the same decorative lot.
+Yes. Because 99 Points Furniture runs both cabinetry (`K/W/V`) and door–wall pressing/sanding (`D`) inside the same 40,000 m² combined Jiangmen plants (existing + new), open-kitchen fronts and living-room wall panels can be pressed from the same decorative lot.
 
 **Do super-matte handleless finishes show surface ripples under intense Dubai sunlight?**  
 Calibrating substrates through a **`HOLD` wide-belt sander** before pressing anti-fingerprint matte films dramatically reduces grazing-light ripples; always approve physical swatches under site lighting first.

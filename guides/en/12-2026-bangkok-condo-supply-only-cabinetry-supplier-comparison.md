@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [2026 Bangkok Condo Supply-Only Kitchen & Four-Cabinetry Supplier Comparison Guide (With Two-Layout BOQ RFQ Template)](https://99-furniture.com/en/blog/2026-bangkok-condo-supply-only-cabinetry-supplier-comparison/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/12-2026-bangkok-condo-supply-only-cabinetry-supplier-comparison.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/12-2026-bangkok-condo-supply-only-cabinetry-supplier-comparison.md)
 
 # 2026 Bangkok Condo Supply-Only Kitchen & Four-Cabinetry Supplier Comparison Guide (With Two-Layout BOQ RFQ Template)
 

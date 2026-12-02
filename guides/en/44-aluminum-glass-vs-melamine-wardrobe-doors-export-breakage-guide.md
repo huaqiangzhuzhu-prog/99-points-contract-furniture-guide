@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Aluminium-Frame Glass vs. Engineered Melamine/Plywood Wardrobe Doors (`W` Series): Humidity & Export Breakage Guide](https://99-furniture.com/en/blog/aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/44-aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/44-aluminum-glass-vs-melamine-wardrobe-doors-export-breakage-guide.md)
 
 # Aluminium-Frame Glass vs. Engineered Melamine/Plywood Wardrobe Doors (`W` Series): Humidity & Export Breakage Guide
 

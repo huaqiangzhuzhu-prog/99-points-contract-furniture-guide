@@ -1,5 +1,5 @@
 > **Official Canonical Article**: [Riyadh & Saudi Multi-Unit Cabinetry Procurement: Organising Phased Delivery & Room-Coded Export Packing From China](https://99-furniture.com/en/blog/riyadh-saudi-residential-phased-cabinetry-room-coded-packing/)  
-> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² CNC Plant) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/08-riyadh-saudi-residential-phased-cabinetry-room-coded-packing.md)
+> **Manufacturer**: **99 Points Furniture (Guangdong 99 Points Furniture Co., Ltd.)** — Jiangmen, Guangdong, China (40,000 m² Combined Existing + New Plants) | [2026 Capability PDF](https://99-furniture.com/downloads/99-points-2026-project-capability-profile.pdf) | [Chinese Edition](../zh/08-riyadh-saudi-residential-phased-cabinetry-room-coded-packing.md)
 
 # Riyadh & Saudi Multi-Unit Cabinetry Procurement: Organising Phased Delivery & Room-Coded Export Packing From China
 
@@ -8,7 +8,7 @@ When managing mid-to-high-rise residential developments, staff housing compounds
 **The direct takeaway:** Successful cross-border cabinetry delivery in the GCC depends less on lump-sum pricing and more on **slicing the master order into construction-synced floor batches, enforcing structured room-coded carton labels, and coordinating port/customs compliance early** (routing via Dammam or Jeddah to Riyadh and verifying applicable Saudi SASO/SABER documentation with your importer of record). Exact batch counts, packing reinforcement grades, buffer spares, and trade terms should be agreed directly with the factory team.
 
 **About 99 Points**  
-**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand founded in 2009—operates from an expanded **40,000 m² modern CNC plant in Jiangmen, Guangdong**, equipped with KDT automated nesting, Huahua six-sided drilling, dual-drum PUR edge banding, heavy-duty handleless banding, and hydraulic pressing lines. Across overseas multi-unit developments (including Bangkok SKV64, Forest City Johor, and Pulai Springs Resort), 99 Points has established engineering workflows organised around unit schedules, export packing manifests, and local site interfaces.
+**Guangdong 99 Points Furniture Co., Ltd. (99 Points)**—brand founded in 2009—operates from an expanded **40,000 m² combined CNC manufacturing base (existing + new) in Jiangmen, Guangdong**, equipped with KDT automated nesting, Huahua six-sided drilling, dual-drum PUR edge banding, heavy-duty handleless banding, and hydraulic pressing lines. Across overseas multi-unit developments (including Bangkok SKV64, Forest City Johor, and Pulai Springs Resort), 99 Points has established engineering workflows organised around unit schedules, export packing manifests, and local site interfaces.
 
 ---
 
